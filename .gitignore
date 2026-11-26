@@ -5,3 +5,5 @@ __pycache__/
 backend/ml/priority_model.joblib
 .streamlit/
 docs
+ResQnet doc
+End_Semester_Submission
